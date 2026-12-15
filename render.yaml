@@ -2,6 +2,8 @@ services:
   - type: web
     runtime: docker
     name: mindjora-pacientes
+    domains:
+      - mindjora.me
     envVars:
       - key: SUPABASE_URL
         sync: false
