@@ -222,10 +222,6 @@ abstract final class AppText {
     height: 1.45,
   );
 
-  /// Aviso legal que comparten el login y el registro.
-  static const String privacyNotice =
-      'Privacidad y retención de datos: pendiente de verificación humana.';
-
   /// Aviso del pie del diario, tal como llega en la captura de diseño.
   ///
   /// Es una afirmación legal (secreto profesional y normativa sanitaria), así

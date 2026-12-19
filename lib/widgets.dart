@@ -488,6 +488,7 @@ class PrivacyNotice extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    if (text == null || text!.isEmpty) return const SizedBox.shrink();
     final fill = background ?? AppColors.noticeBg;
     final stroke = borderColor ?? AppColors.border;
     final content = Container(
@@ -509,7 +510,7 @@ class PrivacyNotice extends StatelessWidget {
           const SizedBox(width: 10),
           Expanded(
             child: Text(
-              text ?? AppText.privacyNotice,
+              text!,
               textAlign: centered == true ? TextAlign.center : TextAlign.start,
               style: AppText.footer,
             ),
